@@ -1,0 +1,139 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+.container{
+    height: 100vh;
+    background: #565656;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.card{
+    width: 1080px;
+    height: 600px;
+    background: #F8F8F8;
+    display: flex;
+}
+.login-page{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;   
+}
+
+.image-section{
+    width: 100%;
+    height: 100%;
+}
+.image-section img{
+    width: 100%;
+    height: 100%;
+}
+.heading-title{
+    margin-bottom: 40px;
+}
+.heading-title .title{
+    font-size: 34px;
+    font-weight: 500;
+    color: #030303;
+    text-transform: uppercase;
+}
+.heading-title p{
+    font-size: 14px;
+    color: #636364;
+}
+.input-box{
+    width: 100%;
+    margin: 22px 0;
+}
+.input-box label{
+    display: block;
+    margin-bottom: 6px;
+    color: #181818;
+    font-size: 14px;
+}
+.input-box input{
+    width: 100%;
+    height: 42px;
+    border-radius: 12px;
+    border: 1.6px solid #b5b5b5;
+    outline: none;
+    padding: 10px 14px;
+    color: #636364;
+}
+.input-box input::placeholder{
+    font-size: 14px;
+}
+.forgot-link{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.forgot-link label{
+    font-size: 12px;
+    color: #181818;
+}
+.checkbox{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    justify-content: center;
+}
+.forgot-pass{
+    text-decoration: none;
+    font-size: 12px;
+    color: #181818;
+}
+.btn{
+    width: 100%;
+    height: 42px;
+    border-radius: 12px;
+    border: none;
+    background: #EA454C;
+    color: #ffffff;
+    font-size: 14px;
+    margin: 12px 0;
+    cursor: pointer;
+}
+.social-link{
+    width: 100%;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #fff;
+    border-radius: 12px;
+    border: 2px solid #b5b5b5;
+}
+.social-link i{
+    color: #EA454C;
+    font-size: 24px;
+    margin-right: 10px;
+}
+.social-link span{
+    font-size: 14px;
+    color: #000;
+}
+.signup-acc{
+    width: 100%;
+    margin-top: 18px;
+    text-align: center;
+}
+.signup-acc p{
+    font-size: 10px;
+    color: #595959;
+}
+.signup-acc a{
+    font-size: 12px;
+    display: inline-flex;
+    text-decoration: none;
+    color: #EA454C;
+}
